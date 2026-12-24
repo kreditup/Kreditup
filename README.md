@@ -5,6 +5,7 @@ A mobile-first KREDITUP demo with separate customer and administrator experience
 ## Demo accounts
 
 - Admin: mobile `08000000001`, password `Admin123!`
+- Admin: mobile `9898979798`, password `Admin123!`
 - Customer: mobile `08012345678`, password `Customer123!`
 
 ## Features

@@ -1,4 +1,29 @@
-# Gradle files
+Hi there 👋
+
+<!-Update KREDITUP with a secure Admin Dashboard.
+
+ADMIN FEATURES:
+
+Only authenticated Admin can access the Admin Dashboard.
+Add Admin Login.
+Add Edit Loan Amount button.
+Add Edit Remaining Balance.
+Add Edit Due Date.
+Add Save Changes and Cancel buttons.
+Add customer search by registered mobile number.
+Add payment history.
+Add audit history showing old amount, new amount, date and admin identity.
+CUSTOMER FEATURES:
+
+Customers can only view their own loan details.
+Customers cannot edit any loan amount or payment record.
+SECURITY:
+
+Use server-side authentication and authorization.
+Never rely only on hiding buttons in the frontend.
+Use demo data until secure backend is configured.
+Do not create fake payment confirmations.
+Use a professional blue and white mobile-first design.- kreditup/Kreditup is a ✨ special ✨ repository because its README.md (this file) appears on your GitHub profile.
 .gradle/
 build/
 .kotlin/

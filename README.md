@@ -1,41 +1,26 @@
-## Hi there 👋
+# KREDITUP
 
-<!-Update KREDITUP with a secure Admin Dashboard.
+A mobile-first KREDITUP demo with separate customer and administrator experiences.
 
-ADMIN FEATURES:
+## Demo accounts
 
-1. Only authenticated Admin can access the Admin Dashboard.
-2. Add Admin Login.
-3. Add Edit Loan Amount button.
-4. Add Edit Remaining Balance.
-5. Add Edit Due Date.
-6. Add Save Changes and Cancel buttons.
-7. Add customer search by registered mobile number.
-8. Add payment history.
-9. Add audit history showing old amount, new amount, date and admin identity.
+- Admin: mobile `08000000001`, password `Admin123!`
+- Customer: mobile `08012345678`, password `Customer123!`
 
-CUSTOMER FEATURES:
+## Features
 
-1. Customers can only view their own loan details.
-2. Customers cannot edit any loan amount or payment record.
+- Server-side session cookies and role checks
+- Protected admin and customer dashboards
+- Customer mobile-number search
+- Loan amount, balance, and due-date editing
+- Save/cancel workflow
+- Read-only payment history
+- Administrative audit history
+- Demo data only; no fake payment confirmation
 
-SECURITY:
+## Run locally
 
-* Use server-side authentication and authorization.
-* Never rely only on hiding buttons in the frontend.
-* Use demo data until secure backend is configured.
-* Do not create fake payment confirmations.
-* Use a professional blue and white mobile-first design.-
-**kreditup/Kreditup** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+```bash
+npm install
+npm run dev
+```
